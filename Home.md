@@ -40,7 +40,7 @@ Welcome to the Æaləpbeyt wiki!
 |Æatòta|Jɛma|Qala IPA| Ŧóṗsë |
 | --- | --- | --- | --- |
 | Ĝ ĝ | Ĝamal| | |
-| Ḱ ḱ| K̂ap| | |
+| K̂ k̂| K̂ap| | |
 | Ẑ ẑ| Ẑayn| | |
 
 ## Zawåë - Vowels
@@ -52,7 +52,7 @@ Welcome to the Æaləpbeyt wiki!
 | Ɛ ɛ| Zlama Qəjya| | |
 |Ò ò |Rḃaxa | | |   
 |Ó ó | Roaca| | |
-| Ý ý Y̏	y̏| Xoaca| | |
+| Ý ý | Xoaca| | |
 
 ## Syamë - Plural Vowels
 |Syamë|Qala IPA| Ŧóṗsë |
