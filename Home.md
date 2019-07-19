@@ -6,9 +6,9 @@ Welcome to the Æaləpbeyt wiki!
 | Æ æ | Æaləp | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
 | B b | Beyt | [b]| Baba, sabab |
 | G g | Gamal | [g] yən [ɟ] | gómla, təlga |
-| D d| Dalat | [d] | dawa, cadråa |
+| D d| Dalat | [d] | daoa, cadråa |
 | H h | He | [h] yən [∅] | haonana, nəhra |
-| O o | Oao | [w] yən [v] | Warda, Cawma |
+| O o | Oao | [w] yən [v] | Oarda, Caoma |
 |Z z | Zayn | [z] | Zuze, Æazɛl |
 | X x | Xeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
 | Ŧ ŧ|Ŧeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
@@ -43,8 +43,8 @@ Welcome to the Æaləpbeyt wiki!
 | K̂ k̂| K̂ap| | |
 | Ẑ ẑ| Ẑayn| | |
 
-## Zawåë - Vowels
-|Zawåa|Jɛma|Qala IPA| Ŧóṗsë |
+## Zaoåë - Vowels
+|Zaoåa|Jɛma|Qala IPA| Ŧóṗsë |
 | --- | --- | --- | --- |
 |A a |Zqapa | | |
 | Ə ə |Ptak̇a | | |
