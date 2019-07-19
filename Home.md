@@ -39,9 +39,9 @@ Welcome to the Æaləpbeyt wiki!
 ## Æaləpbeyt Məǧlýyanayë - Worn Letters
 |Æatòta|Jɛma|Qala IPA| Ŧóṗsë |
 | --- | --- | --- | --- |
-| Ḡ ḡ | Ĝamal| | |
-| K̄ k̄| K̂ap| | |
-| Z̄ z̄| Ẑayn| | |
+| Ĝ ĝ | Ĝamal| | |
+| K̂ k̂| K̂ap| | |
+| Ẑ ẑ| Ẑayn| | |
 
 ## Zawåë - Vowels
 |Zawåa|Jɛma|Qala IPA| Ŧóṗsë |
