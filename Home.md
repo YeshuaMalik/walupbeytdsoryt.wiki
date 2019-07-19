@@ -52,7 +52,7 @@ Welcome to the Æaləpbeyt wiki!
 | Ɛ ɛ| Zlama Qəjya| | |
 |Ò ò |Rḃaxa | | |   
 |Ó ó | Roaca| | |
-| Ý ý| Xoaca| | |
+| Ý ý Y̏	y̏| Xoaca| | |
 
 ## Syamë - Plural Vowels
 |Syamë|Qala IPA| Ŧóṗsë |
