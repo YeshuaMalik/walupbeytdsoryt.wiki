@@ -11,7 +11,7 @@ Welcome to the Æaləpbeyt wiki!
 | O o | Oao | [w] yən [v] | Warda, Cawma |
 |Z z | Zayn | [z] | Zuze, Æazɛl |
 | X x | Xeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
-| Ţ ţ|Ţeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
+| Ŧ ŧ|Ŧeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
 | Y y|Yod | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
 | K k | Kap | [k] yən [∅] | Æəlaha, dɛæḃa |
 | L l | Ləməd | [l]  | Æəlaha, dɛæḃa |
@@ -39,9 +39,9 @@ Welcome to the Æaləpbeyt wiki!
 ## Æaləpbeyt Məǧlýyanayë - Worn Letters
 |Æatòta|Jɛma|Qala IPA| Ŧóṗsë |
 | --- | --- | --- | --- |
-| Ĝ ĝ | Ǧamal| | |
-| K̂ k̂| Ǩap| | |
-| Ẑ ẑ| Žayn| | |
+| Ĝ ĝ | Ĝamal| | |
+| K̂ k̂| K̂ap| | |
+| Ẑ ẑ| Ẑayn| | |
 
 ## Zawåë - Vowels
 |Zawåa|Jɛma|Qala IPA| Ŧóṗsë |
