@@ -11,7 +11,7 @@ Welcome to the Æaləpbeyt wiki!
 | O o | Oao | [w] yən [v] | Warda, Cawma |
 |Z z | Zayn | [z] | Zuze, Æazɛl |
 | X x | Xeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
-| T̂ t̂|Ťeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
+| Ţ ţ|Ţeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
 | Y y|Yod | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
 | K k | Kap | [k] yən [∅] | Æəlaha, dɛæḃa |
 | L l | Ləməd | [l]  | Æəlaha, dɛæḃa |
