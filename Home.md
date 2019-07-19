@@ -17,7 +17,7 @@ Welcome to the Æaləpbeyt wiki!
 | L l | Ləməd | [l]  | Æəlaha, dɛæḃa |
 | M m | Mým | [M]  | Æəlaha, dɛæḃa |
 | N n | Nón | [l]  | Æəlaha, dɛæḃa |
-| S s | Sɛmka | [s]  | Æəlaha, dɛæḃa |
+| S s | Sɛmkat | [s]  | Æəlaha, dɛæḃa |
 | Å å | Åe | [ʔ], [ʕ], [◌ˤ] yən [∅] | Åróḃta, Ådana, baåɛn |
 | P p | Pe | [p] yən [∅]  | Æəlaha, dɛæḃa |
 | Ç ç | Çade | [sˤ]  | Æəlaha, dɛæḃa |
