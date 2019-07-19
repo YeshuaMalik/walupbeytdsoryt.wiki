@@ -22,7 +22,7 @@ Welcome to the Æaləpbeyt wiki!
 | P p | Pe | [p] yən [∅]  | Æəlaha, dɛæḃa |
 | Ç ç | Çade | [sˤ]  | Æəlaha, dɛæḃa |
 | Q q | Qop | [qˤ]  | Æəlaha, dɛæḃa |
-| R r | Reyj | [r]  | Æəlaha, dɛæḃa |
+| R r | Reyš | [r]  | Æəlaha, dɛæḃa |
 | Š š | Šýn | [ʃ]  | Æəlaha, dɛæḃa |
 | T t | Təo | [t]  | Æəlaha, dɛæḃa |
 
