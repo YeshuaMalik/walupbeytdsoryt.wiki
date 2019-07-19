@@ -40,7 +40,7 @@ Welcome to the Æaləpbeyt wiki!
 |Æatòta|Jɛma|Qala IPA| Ŧóṗsë |
 | --- | --- | --- | --- |
 | Ĝ ĝ | Ĝamal| | |
-| K̂ k̂| K̂ap| | |
+| Ḱ ḱ| K̂ap| | |
 | Ẑ ẑ| Ẑayn| | |
 
 ## Zawåë - Vowels
