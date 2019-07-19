@@ -1,7 +1,7 @@
 Welcome to the Æaləpbeyt wiki!
 
 ## Æaləpbeyt - Alphabet
-| Æatòta | Jɛma | Qala IPA | Ŧóṗsë |
+| Æatòta | Šɛma | Qala IPA | Ŧóṗsë |
 | --- | --- | --- | --- |
 | Æ æ | Æaləp | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
 | B b | Beyt | [b]| Baba, sabab |
@@ -12,7 +12,7 @@ Welcome to the Æaləpbeyt wiki!
 |Z z | Zayn | [z] | Zuze, Æazɛl |
 | X x | Xeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
 | Ŧ ŧ|Ŧeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
-| Y y|Yod | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
+| Y y|Yod | [j] | Æəlaha, dɛæḃa |
 | K k | Kap | [k] yən [∅] | Æəlaha, dɛæḃa |
 | L l | Ləməd | [l]  | Æəlaha, dɛæḃa |
 | M m | Mým | [M]  | Æəlaha, dɛæḃa |
@@ -26,8 +26,11 @@ Welcome to the Æaləpbeyt wiki!
 | Š š | Šýn | [ʃ]  | Æəlaha, dɛæḃa |
 | T t | Təo | [t]  | Æəlaha, dɛæḃa |
 
+### Yaosɛp bròna d’daoýd, la zadået lɛ’šqala d’haoya bək̇tók̇, sabab ho d’pýš leh b’ţýna býóh mɛn róxa d’qódša ýleh. 
+### Bɛt həçla bròna, ó’bɛt qareyt šɛmeh ýšòå, sabab hao bɛt pərɛq l’åəmeh mɛn xţýyatÿhy.
+
 ## Æaləpbeyt Rukakhanayë - Soft Letters
-|Æatòta|Jɛma|Qala IPA| Ŧóṗsë |
+|Æatòta|Šɛma|Qala IPA| Ŧóṗsë |
 | --- | --- | --- | --- |
 | Ḃ ḃ| Ḃeyt | [w] yən [v]| ktaḃa |
 | Ġ ġ|Ġamal |[ɣ] | ġzala | 
@@ -37,19 +40,19 @@ Welcome to the Æaləpbeyt wiki!
 | Ṫ ṫ|Ṫəo | x | x |
 
 ## Æaləpbeyt Məĝlýyanayë - Worn Letters
-|Æatòta|Jɛma|Qala IPA| Ŧóṗsë |
+|Æatòta|Šɛma|Qala IPA| Ŧóṗsë |
 | --- | --- | --- | --- |
 | Ĝ ĝ | Ĝamal| | |
 | K̂ k̂| K̂ap| | |
 | Ẑ ẑ| Ẑayn| | |
 
 ## Zaoåë - Vowels
-|Zaoåa|Jɛma|Qala IPA| Ŧóṗsë |
+|Zaoåa|Šɛma|Qala IPA| Ŧóṗsë |
 | --- | --- | --- | --- |
 |A a |Zqapa | | |
 | Ə ə |Ptak̇a | | |
-|E e  |Zlama Pjýqa | | |
-| Ɛ ɛ| Zlama Qəjya| | |
+|E e  |Zlama Pšýqa | | |
+| Ɛ ɛ| Zlama Qəšya| | |
 |Ò ò |Rḃaxa | | |   
 |Ó ó | Roaca| | |
 | Ý ý | Xoaca| | |
