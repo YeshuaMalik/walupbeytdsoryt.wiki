@@ -39,9 +39,9 @@ Welcome to the Æaləpbeyt wiki!
 ## Æaləpbeyt Məǧlýyanayë - Worn Letters
 |Æatòta|Jɛma|Qala IPA| Ŧóṗsë |
 | --- | --- | --- | --- |
-| Ǧ ǧ | Ǧamal| | |
-| Ǩ ǩ| Ǩap| | |
-| Ž ž| Žayn| | |
+| Ĝ ĝ | Ǧamal| | |
+| K̂ k̂| Ǩap| | |
+| Ẑ ẑ| Žayn| | |
 
 ## Zawåë - Vowels
 |Zawåa|Jɛma|Qala IPA| Ŧóṗsë |
@@ -51,8 +51,8 @@ Welcome to the Æaləpbeyt wiki!
 |E e  |Zlama Pjýqa | | |
 | Ɛ ɛ| Zlama Qəjya| | |
 |Ò ò |Rḃaxa | | |   
-|Ó ó | Rwaca| | |
-| Ý ý| Xwaca| | |
+|Ó ó | Roaca| | |
+| Ý ý| Xoaca| | |
 
 ## Syamë - Plural Vowels
 |Syamë|Qala IPA| Ŧóṗsë |
