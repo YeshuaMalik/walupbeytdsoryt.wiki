@@ -26,8 +26,10 @@ Welcome to the Æaləpbeyt wiki!
 | Š š | Šýn | [ʃ]  | Æəlaha, dɛæḃa |
 | T t | Təo | [t]  | Æəlaha, dɛæḃa |
 
-### Yaosɛp bròna d’daoýd, la zadået lɛ’šqala d’haoya bək̇tók̇, sabab ho d’pýš leh b’ţýna býóh mɛn róxa d’qódša ýleh. 
-### Bɛt həçla bròna, ó’bɛt qareyt šɛmeh ýšòå, sabab hao bɛt pərɛq l’åəmeh mɛn xţýyatÿhy.
+# Yaosɛp bròna d’daoýd, la zadået lɛ’šqala d’haoya bək̇tók̇, sabab ho d’pýš leh b’ţýna býóh mɛn róxa d’qódša ýleh. 
+#``
+***
+`` Bɛt həçla bròna, ó’bɛt qareyt šɛmeh ýšòå, sabab hao bɛt pərɛq l’åəmeh mɛn xţýyatÿhy.
 
 ## Æaləpbeyt Rukakhanayë - Soft Letters
 |Æatòta|Šɛma|Qala IPA| Ŧóṗsë |
@@ -42,7 +44,7 @@ Welcome to the Æaləpbeyt wiki!
 ## Æaləpbeyt Məĝlýyanayë - Worn Letters
 |Æatòta|Šɛma|Qala IPA| Ŧóṗsë |
 | --- | --- | --- | --- |
-| Ĝ ĝ | Ĝamal| | |
+| Ĝ ĝ| Ĝamal| | |
 | K̂ k̂| K̂ap| | |
 | Ẑ ẑ| Ẑayn| | |
 
