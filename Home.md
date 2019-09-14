@@ -11,7 +11,7 @@ Welcome to the Æalupbeyt wiki!
 | O o | Oao | [w] yun [v] | Oarda, Caoma |
 |Z z | Zayn | [z] | Zózë, Æazil |
 | X x | Xeyt | [ʔ] yun [∅] | Æulaha, diæbva |
-| W w|Weyt | [ʔ] yun [∅] | Æulaha, diæbva |
+| W w|Weyt | [tˤ] | Weyra, xiwë |
 | Y y|Yod | [j] | Æulaha, diæbva |
 | K k | Kap | [k] yun [∅] | Æulaha, diæbva |
 | L l | Lumud | [l]  | Æulaha, diæbva |
