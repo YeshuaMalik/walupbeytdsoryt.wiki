@@ -1,66 +1,67 @@
-Welcome to the Æaləpbeyt wiki!
+Welcome to the Æalupbeyt wiki!
 
-## Æaləpbeyt - Alphabet
-| Æatòta | Šɛma | Qala IPA | Ŧóṗsë |
+## Æalupbeyt - Alphabet
+| Æatòta | Jima | Qala IPA | Wópfsë |
 | --- | --- | --- | --- |
-| Æ æ | Æaləp | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
+| Æ æ | Æalup | [ʔ] yun [∅] | Æulaha, diæḃa |
 | B b | Beyt | [b]| Baba, sabab |
-| G g | Gamal | [g] yən [ɟ] | gómla, təlga |
+| G g | Gamal | [g] yun [ɟ] | gómla, tulga |
 | D d| Dalat | [d] | daoa, cadråa |
-| H h | He | [h] yən [∅] | haonana, nəhra |
-| O o | Oao | [w] yən [v] | Oarda, Caoma |
-|Z z | Zayn | [z] | Zuze, Æazɛl |
-| X x | Xeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
-| Ŧ ŧ|Ŧeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
-| Y y|Yod | [j] | Æəlaha, dɛæḃa |
-| K k | Kap | [k] yən [∅] | Æəlaha, dɛæḃa |
-| L l | Ləməd | [l]  | Æəlaha, dɛæḃa |
-| M m | Mým | [M]  | Æəlaha, dɛæḃa |
-| N n | Nón | [l]  | Æəlaha, dɛæḃa |
-| S s | Sɛmkat | [s]  | Æəlaha, dɛæḃa |
-| Å å | Åe | [ʔ], [ʕ], [◌ˤ] yən [∅] | Åróḃta, Ådana, baåɛn |
-| P p | Pe | [p] yən [∅]  | Æəlaha, dɛæḃa |
-| Ç ç | Çade | [sˤ]  | Æəlaha, dɛæḃa |
-| Q q | Qop | [qˤ]  | Æəlaha, dɛæḃa |
-| R r | Reyš | [r]  | Æəlaha, dɛæḃa |
-| Š š | Šýn | [ʃ]  | Æəlaha, dɛæḃa |
-| T t | Təo | [t]  | Æəlaha, dɛæḃa |
+| H h | He | [h] yun [∅] | haonana, nuhra |
+| O o | Oao | [w] yun [v] | Oarda, Caoma |
+|Z z | Zayn | [z] | Zuze, Æazil |
+| X x | Xeyt | [ʔ] yun [∅] | Æulaha, diæḃa |
+| W w|Weyt | [ʔ] yun [∅] | Æulaha, diæḃa |
+| Y y|Yod | [j] | Æulaha, diæḃa |
+| K k | Kap | [k] yun [∅] | Æulaha, diæḃa |
+| L l | Lumud | [l]  | Æulaha, diæḃa |
+| M m | Mým | [M]  | Æulaha, diæḃa |
+| N n | Nón | [l]  | Æulaha, diæḃa |
+| S s | Simkat | [s]  | Æulaha, diæḃa |
+| Å å | Åe | [ʔ], [ʕ], [◌ˤ] yun [∅] | Åróḃta, Ådana, baåin |
+| P p | Pe | [p] yun [∅]  | Æulaha, diæḃa |
+| C c | Çade | [sˤ]  | Æulaha, diæḃa |
+| Q q | Qop | [qˤ]  | Æulaha, diæḃa |
+| R r | Reyj | [r]  | Æulaha, diæḃa |
+| J j | Jýn | [ʃ]  | Æulaha, diæḃa |
+| T t | Tuo | [t]  | Æulaha, diæḃa |
 
-# Yaosɛp bròna d’daoýd, la zadået lɛ’šqala d’haoya bək̇tók̇, sabab ho d’pýš leh b’ţýna býóh mɛn róxa d’qódša ýleh. 
+# Yaosip bròna d’daoýd, la zadået li’jqala d’haoya bukftókf, sabab hao d’pýj leh b’wýna býóh min róxa d’qódja ýleh. 
 #``
 ***
-`` Bɛt həçla bròna, ó’bɛt qareyt šɛmeh ýšòå, sabab hao bɛt pərɛq l’åəmeh mɛn xţýyatÿhy.
+`` Bit hucla bròna, ó’bit qareyt jimeh ýjòå, sabab hao bit puriq l’åumeh min xwýyatÿhy.
 
-## Æaləpbeyt Rukakhanayë - Soft Letters
-|Æatòta|Šɛma|Qala IPA| Ŧóṗsë |
+## Æalupbeyt Rukakhanayë - Soft Letters
+|Æatòta|jima|Qala IPA| Wópfsë |
 | --- | --- | --- | --- |
-| Ḃ ḃ| Ḃeyt | [w] yən [v]| ktaḃa |
-| Ġ ġ|Ġamal |[ɣ] | ġzala | 
-| Ḋ ḋ| Ḋalat| x | x |
-| K̇ k̇| K̇ap| x | x |
-|Ṗ ṗ | Ṗe| x | x |
-| Ṫ ṫ|Ṫəo | x | x |
+| Bv bv| Bveyt | [w] yun [v]| ktabva |
+| Gv gv|Gvamal |[ɣ] | Gvzala | 
+| Dv dv| Dvalat| x | x |
+| Kf kf| Kfap| x | x |
+|Pf pf | pfe| x | x |
+| Tf tf|Tfuo | x | x |
 
-## Æaləpbeyt Məĝlýyanayë - Worn Letters
-|Æatòta|Šɛma|Qala IPA| Ŧóṗsë |
+## Æalupbeyt Mugglýyanayë - Worn Letters
+|Æatòta|jima|Qala IPA| Wópfsë |
 | --- | --- | --- | --- |
-| Ĝ ĝ| Ĝamal| | |
-| K̂ k̂| K̂ap| | |
-| Ẑ ẑ| Ẑayn| | |
+| Gg gg| Ggamal| | |
+| Kk kk| Kkap| | |
+| Zz zz| Zzayn| | |
+| Jj jj| Jjýn| | |
 
 ## Zaoåë - Vowels
-|Zaoåa|Šɛma|Qala IPA| Ŧóṗsë |
+|Zaoåa|jima|Qala IPA| Wópfsë |
 | --- | --- | --- | --- |
 |A a |Zqapa | | |
-| Ə ə |Ptak̇a | | |
-|E e  |Zlama Pšýqa | | |
-| Ɛ ɛ| Zlama Qəšya| | |
-|Ò ò |Rḃaxa | | |   
+| U u |Ptak̇a | | |
+|E e  |Zlama Pjýqa | | |
+| i i| Zlama Qujya| | |
+|Ò ò |Rbvaxa | | |   
 |Ó ó | Roaca| | |
 | Ý ý | Xoaca| | |
 
 ## Syamë - Plural Vowels
-|Syamë|Qala IPA| Ŧóṗsë |
+|Syamë|Qala IPA| Wópfsë |
 | --- | --- | --- |
 | Ë ë| x| x|
 |Ÿ ÿ |x |x |
