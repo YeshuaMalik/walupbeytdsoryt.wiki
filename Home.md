@@ -1,30 +1,30 @@
 Welcome to the Æalupbeyt wiki!
 
 ## Æalupbeyt - Alphabet
-| Æatòta | Jima | Qala IPA | Wópfsë |
-| --- | --- | --- | --- |
-| Æ æ | Æalup | [ʔ] yun [∅] | Æulaha, diæbva |
-| B b | Beyt | [b]| Baba, sabab |
-| G g | Gamal | [g] yun [ɟ] | gómla, tulga |
-| D d| Dalat | [d] | daoa, cadråa |
-| H h | He | [h] yun [∅] | haonana, nuhra |
-| O o | Oao | [w] yun [v] | Oarda, Caoma |
-|Z z | Zayn | [z] | Zózë, Æazil |
-| X x | Xeyt | [ʔ] yun [∅] | Æulaha, diæbva |
-| W w|Weyt | [tˤ] | Weyra, xiwë |
-| Y y|Yod | [j] | Æulaha, diæbva |
-| K k | Kap | [k] yun [∅] | Æulaha, diæbva |
-| L l | Lumud | [l]  | Æulaha, diæbva |
-| M m | Mým | [M]  | Æulaha, diæbva |
-| N n | Nón | [l]  | Æulaha, diæbva |
-| S s | Simkat | [s]  | Æulaha, diæbva |
-| Å å | Åe | [ʔ], [ʕ], [◌ˤ] yun [∅] | Åróbvta, Ådana, (æana) baåin |
-| P p | Pe | [p]  | Æulaha, diæbva |
-| C c | Cade | [sˤ]  | Æulaha, diæbva |
-| Q q | Qop | [qˤ]  | Æulaha, diæbva |
-| R r | Reyj | [r]  | Æulaha, diæbva |
-| J j | Jýn | [ʃ]  | Æulaha, diæbva |
-| T t | Tuo | [t]  | Æulaha, diæbva |
+| ---| Æatòta | Jima | Qala IPA | Wópfsë |
+|--- | --- | --- | --- | --- |
+| ܐ| Æ æ | Æalup | [ʔ] yun [∅] | Æulaha, diæbva |
+|ܒ | B b | Beyt | [b]| Baba, sabab |
+|ܓ| G g | Gamal | [g] yun [ɟ] | gómla, tulga |
+| ܕ| D d| Dalat | [d] | daoa, cadråa |
+|ܗ | H h | He | [h] yun [∅] | haonana, nuhra |
+| ܘ| O o | Oao | [w] yun [v] | Oarda, Caoma |
+| ܙ|Z z | Zayn | [z] | Zózë, Æazil |
+|ܚ | X x | Xeyt | [ʔ] yun [∅] | Æulaha, diæbva |
+|ܛ | W w|Weyt | [tˤ] | Weyra, xiwë |
+| ܝ| Y y|Yod | [j] | Æulaha, diæbva |
+| ܟ| K k | Kap | [k] yun [∅] | Æulaha, diæbva |
+| ܠ| L l | Lumud | [l]  | Æulaha, diæbva |
+| ܡ| M m | Mým | [M]  | Æulaha, diæbva |
+|ܢ | N n | Nón | [l]  | Æulaha, diæbva |
+| ܣ| S s | Simkat | [s]  | Æulaha, diæbva |
+| ܥ| Å å | Åe | [ʔ], [ʕ], [◌ˤ] yun [∅] | Åróbvta, Ådana, (æana) baåin |
+|ܦ | P p | Pe | [p]  | Æulaha, diæbva |
+|ܨ | C c | Cade | [sˤ]  | Æulaha, diæbva |
+|ܩ | Q q | Qop | [qˤ]  | Æulaha, diæbva |
+| ܪ| R r | Reyj | [r]  | Æulaha, diæbva |
+|ܫ | J j | Jýn | [ʃ]  | Æulaha, diæbva |
+| ܬ| T t | Tuo | [t]  | Æulaha, diæbva |
 
 ## Æalupbeyt Rókakfanayë - Soft Letters
 |Æatòta|Jima|Qala IPA| Wópfsë |
