@@ -26,10 +26,6 @@ Welcome to the Æalupbeyt wiki!
 | J j | Jýn | [ʃ]  | Æulaha, diæbva |
 | T t | Tuo | [t]  | Æulaha, diæbva |
 
-# Yaosip bròna d’daoýd, la zadået li’jqala d’haoya bukftókf, sabab hao d’pýj leh b’wýna býóh min róxa d’qódja ýleh. 
-#
-# Bit hucla bròna, ó’bit qareyt jimeh ýjòå, sabab hao bit puriq l’åumeh min xwýyatÿhy.#
-
 ## Æalupbeyt Rókakfanayë - Soft Letters
 |Æatòta|Jima|Qala IPA| Wópfsë |
 | --- | --- | --- | --- |
@@ -64,3 +60,7 @@ Welcome to the Æalupbeyt wiki!
 | --- | --- | --- |
 | Ë ë| x| x|
 |Ÿ ÿ |x |x |
+
+# Yaosip bròna d’daoýd, la zadået li’jqala d’haoya bukftókf, sabab hao d’pýj leh b’wýna býóh min róxa d’qódja ýleh. 
+#
+# Bit hucla bròna, ó’bit qareyt jimeh ýjòå, sabab hao bit puriq l’åumeh min xwýyatÿhy.#
