@@ -63,4 +63,4 @@ Welcome to the Æalupbeyt wiki!
 
 # Yaosip bròna d’daoýd, la zadået li’jqala d’haoya bukftókf, sabab hao d’pýj leh b’wýna býóh min róxa d’qódja ýleh. 
 #
-# Bit hucla bròna, ó’bit qareyt jimeh ýjòå, sabab hao bit puriq l’åumeh min xwýyatÿhy.#
+# Bit hucla bròna, ó’bit qareyt jimeh ýjòå, sabab hao bit puriq l’åumeh min xwýyatÿhy.
