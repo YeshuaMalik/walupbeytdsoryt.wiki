@@ -19,17 +19,16 @@ Welcome to the Æalupbeyt wiki!
 | N n | Nón | [l]  | Æulaha, diæbva |
 | S s | Simkat | [s]  | Æulaha, diæbva |
 | Å å | Åe | [ʔ], [ʕ], [◌ˤ] yun [∅] | Åróbvta, Ådana, (æana) baåin |
-| P p | Pe | [p] yun [∅]  | Æulaha, diæbva |
-| C c | Çade | [sˤ]  | Æulaha, diæbva |
+| P p | Pe | [p]  | Æulaha, diæbva |
+| C c | Cade | [sˤ]  | Æulaha, diæbva |
 | Q q | Qop | [qˤ]  | Æulaha, diæbva |
 | R r | Reyj | [r]  | Æulaha, diæbva |
 | J j | Jýn | [ʃ]  | Æulaha, diæbva |
 | T t | Tuo | [t]  | Æulaha, diæbva |
 
 # Yaosip bròna d’daoýd, la zadået li’jqala d’haoya bukftókf, sabab hao d’pýj leh b’wýna býóh min róxa d’qódja ýleh. 
-#``
-***
-`` Bit hucla bròna, ó’bit qareyt jimeh ýjòå, sabab hao bit puriq l’åumeh min xwýyatÿhy.
+#
+# Bit hucla bròna, ó’bit qareyt jimeh ýjòå, sabab hao bit puriq l’åumeh min xwýyatÿhy.#
 
 ## Æalupbeyt Rókakfanayë - Soft Letters
 |Æatòta|Jima|Qala IPA| Wópfsë |
