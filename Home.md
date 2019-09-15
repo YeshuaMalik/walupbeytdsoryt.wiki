@@ -18,7 +18,7 @@ Welcome to the Æalupbeyt wiki!
 | ܡ| M m | Mým | [M]  | Æulaha, diæbva |
 |ܢ | N n | Nón | [l]  | Æulaha, diæbva |
 | ܣ| S s | Simkat | [s]  | Æulaha, diæbva |
-| ܥ| Å å | Åe | [ʔ], [ʕ], [◌ˤ] yun [∅] | Åróbvta, Ådana, (æana) baåin |
+| ܥ| F f | Fe | [ʔ], [ʕ], [◌ˤ] yun [∅] | Fróbvta, Œdana, (æana) bafin |
 |ܦ | P p | Pe | [p]  | Æulaha, diæbva |
 |ܨ | C c | Cade | [sˤ]  | Æulaha, diæbva |
 |ܩ | Q q | Qop | [qˤ]  | Æulaha, diæbva |
