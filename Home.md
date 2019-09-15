@@ -1,68 +1,68 @@
-Welcome to the Æalupbeyt wiki!
+Welcome to the Åalæpbeyt wiki!
 
-## Æalupbeyt - Alphabet
-| ---| Æatòta | Jima | Qala IPA | Wópfsë |
+## Åalæpbeyt - Alphabet
+| ---| Åatota | Jœma | Qala IPA | Vuphsë |
 |--- | --- | --- | --- | --- |
-| ܐ| Æ æ | Æalup | [ʔ] yun [∅] | Æulaha, diæbva |
+| ܐ| Å å | Åalæp | [ʔ] yæn [∅] | Åælaha, dœåbha |
 |ܒ | B b | Beyt | [b]| Baba, sabab |
-|ܓ| G g | Gamal | [g] yun [ɟ] | gómla, tulga |
-| ܕ| D d| Dalat | [d] | daoa, cadråa |
-|ܗ | H h | He | [h] yun [∅] | haonana, nuhra |
-| ܘ| O o | Oao | [w] yun [v] | Oarda, Caoma |
-| ܙ|Z z | Zayn | [z] | Zózë, Æazil |
-|ܚ | X x | Xeyt | [ʔ] yun [∅] | Æulaha, diæbva |
-|ܛ | W w|Weyt | [tˤ] | Weyra, xiwë |
-| ܝ| Y y|Yod | [j] | Æulaha, diæbva |
-| ܟ| K k | Kap | [k] yun [∅] | Æulaha, diæbva |
-| ܠ| L l | Lumud | [l]  | Æulaha, diæbva |
-| ܡ| M m | Mým | [M]  | Æulaha, diæbva |
-|ܢ | N n | Nón | [l]  | Æulaha, diæbva |
-| ܣ| S s | Simkat | [s]  | Æulaha, diæbva |
-| ܥ| Œ œ | Œe | [ʔ], [ʕ], [◌ˤ] yun [∅] | Œróbvta, Œdana, (æana) baœin |
-|ܦ | P p | Pe | [p]  | Æulaha, diæbva |
-|ܨ | C c | Cade | [sˤ]  | Æulaha, diæbva |
-|ܩ | Q q | Qop | [qˤ]  | Æulaha, diæbva |
-| ܪ| R r | Reyj | [r]  | Æulaha, diæbva |
-|ܫ | J j | Jýn | [ʃ]  | Æulaha, diæbva |
-| ܬ| T t | Tuo | [t]  | Æulaha, diæbva |
+|ܓ| G g | Gamal | [g], [ɟ], yæn [ɟ͡ʝ]| gumla, tælga |
+| ܕ| D d| Dalat | [d] | dawa, cadrfa |
+|ܗ | H h | He | [h] yæn [∅] | hawnana, næhra |
+| ܘ| W w | Waw | [w] yæn [v] | Warda, Cawma |
+| ܙ|Z z | Zayn | [z] | Zuzë, åazœl |
+|ܚ | X x | Xeyt | [χ], [x], yæn [ħ]| åælaha, dœåbha |
+|ܛ | V v |Veyt | [tˤ] | Veyra, xœvë |
+| ܝ| Y y|Yod | [j] | yolpana |
+| ܟ| K k | Kap | [k], [c], yæn [c͡ç] | Kara, tœkëå |
+| ܠ| L l | Læmæd | [l]  | åælaha, dœåbha |
+| ܡ| M m | Mim | [M]  | åælaha, dœåbha |
+|ܢ | N n | Nun | [l]  | åælaha, dœåbha |
+| ܣ| S s | Sœmkat | [s]  | åælaha, dœåbha |
+| ܥ| F f | Fe | [ʔ], [ʕ], [◌ˤ] yæn [∅] | Œrubhta, Œdana, (åana) baœœn |
+|ܦ | P p | Pe | [p]  | åælaha, dœåbha |
+|ܨ | C c | Cade | [sˤ]  | åælaha, dœåbha |
+|ܩ | Q q | Qop | [qˤ]  | åælaha, dœåbha |
+| ܪ| R r | Reyj | [r]  | åælaha, dœåbha |
+|ܫ | J j | Jin | [ʃ]  | åælaha, dœåbha |
+| ܬ| T t | Tæo | [t]  | åælaha, dœåbha |
 
-## Æalupbeyt Rókakfanayë - Soft Letters
-|Æatòta|Jima|Qala IPA| Wópfsë |
+## Åalæpbeyt Rukakhanayë - Soft Letters
+|Åatota|Jœma|Qala IPA| Vuphsë |
 | --- | --- | --- | --- |
-| Bv bv| Bveyt | [w] yun [v]| ktabva |
-| Gv gv|Gvamal |[ɣ] | Gvzala | 
-| Dv dv| Dvalat| x | x |
-| Kf kf| Kfap| x | x |
-|Pf pf | pfe| x | x |
-| Tf tf|Tfuo | x | x |
+| Bh bh| Bheyt | [w] yæn [v]| ktabha |
+| Gh gh|Ghamal |[ɣ], [ʁ] yæn [ʀ] | Ghzala | 
+| Dh dh| Dhalat| [ð] | x |
+| Kh kh| Khap| [χ] yæn [x] | x |
+|Ph ph | Phe| [f] | x |
+| Th th|Thæo | [θ] | x |
 
-## Æalupbeyt Mugglýyanayë - Worn Letters
-|Æatòta|Jima|Qala IPA| Wópfsë |
+## åalæpbeyt Mæggliyanayë - Worn Letters
+|åatota|Jœma|Qala IPA| Wuphsë |
 | --- | --- | --- | --- |
 | Gg gg| Ggamal| | |
 | Kk kk| Kkap| | |
 | Zz zz| Zzayn| | |
-| Jj jj| Jjýn| | |
+| Jj jj| Jjin| | |
 
 ## Zaoåë - Vowels
-|Zaoåa|Jima|Qala IPA| Wópfsë |
+|Zaoåa|Jœma|Qala IPA| Wuphsë |
 | --- | --- | --- | --- |
 |A a |Zqapa | | |
-| U u |Ptakfa | | |
-|E e  |Zlama Pjýqa | | |
-| i i| Zlama Qujya| | |
-|Ò ò |Rbvaxa | | |   
-|Ó ó | Roaca| | |
-| Ý ý | Xoaca| | |
+| Æ æ |Ptakha | | |
+|E e  |Zlama Pjiqa | | |
+| Œ œ| Zlama Qæjya| | |
+|O o |Rbhaxa | | |   
+|U u | Roaca| | |
+| I i | Xoaca| | |
 
-## Syamë - Plural Vowels
-|Syamë|Qala IPA| Wópfsë |
+## Syamë - Plæral Vowels
+|Syamë|Qala IPA| Vuphsë |
 | --- | --- | --- |
 | Ë ë| x| x|
 |Ÿ ÿ |x |x |
 
-# Yaosip bròna d’daoýd, la zadået li’jqala d’haoya bukftókf, sabab hao d’pýj leh b’wýna býóh min róxa d’qódja ýleh. 
+# Yaosœp brona d’daoýd, la zadået lœ’jqala d’haoya bækhtukh, sabab hao d’pýj leh b’wina biuh mœn ruxa d’qudja ileh. 
 
-# Bit hucla bròna, ó’bit qareyt jimeh ýjòå, sabab hao bit puriq l’åumeh min xwýyatÿhy.
+# Bœt hæcla brona, u’bœt qareyt jœmeh ijoå, sabab hao bœt pærœq l’åæmeh mœn xwiyatÿhy.
 
-# Piwqë qa mótabva d'lýzò, palwi b'yaoma d'åròbvta d'7 canòn 1. 
+# Pœwqë qa mutabha d'lizo, palwœ b'yaoma d'årobhta d'7 canon 1. 
