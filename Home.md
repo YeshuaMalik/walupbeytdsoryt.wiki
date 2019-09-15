@@ -61,8 +61,8 @@ Welcome to the Åalæpbeyt wiki!
 | Ë ë| x| x|
 |Ÿ ÿ |x |x |
 
-# Yaosœp brona d’daoýd, la zadået lœ’jqala d’haoya bækhtukh, sabab hao d’pýj leh b’wina biuh mœn ruxa d’qudja ileh. 
+# Yawsœp brona d’dawid, la zadfet lœ’jqala d’hawya bækhtukh, sabab haw d’pýj leh b’vina biuh mœn ruxa d’qudja ileh. 
 
-# Bœt hæcla brona, u’bœt qareyt jœmeh ijoå, sabab hao bœt pærœq l’åæmeh mœn xwiyatÿhy.
+# Bœt hæcla brona, u’bœt qareyt jœmeh ijof, sabab haw bœt pærœq l’fæmeh mœn xviyatÿhy.
 
-# Pœwqë qa mutabha d'lizo, palwœ b'yaoma d'årobhta d'7 canon 1. 
+# Pœvqë qa mutabha d'lœzo, palvœ b'yawma d'vrubhta d'7 canon 1. 
