@@ -3,7 +3,7 @@ Welcome to the Åalæpbeyt wiki!
 ## Åalæpbeyt - Alphabet
 | ---| Åatota | Jœma | Qala IPA | Vuphsë |
 |--- | --- | --- | --- | --- |
-| ###ܐ| Å å | Åalæp | [ʔ] yæn [∅] | Åælaha, dœåbha |
+| # ܐ| Å å | Åalæp | [ʔ] yæn [∅] | Åælaha, dœåbha |
 |ܒ | B b | Beyt | [b]| Baba, sabab |
 |ܓ| G g | Gamal | [g], [ɟ], yæn [ɟ͡ʝ]| gumla, tælga |
 | ܕ| D d| Dalat | [d] | dawa, cadrfa |
