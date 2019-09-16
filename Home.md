@@ -1,33 +1,33 @@
 Welcome to the Åalæpbeyt wiki!
 
 ## Åalæpbeyt - Alphabet
-| ---| Åatota | Jœma | Qala IPA | Vuphsë |
+| ---| Åatota | Jœma | Qala IPA | Fuphsë |
 |--- | --- | --- | --- | --- |
 | ܐ| Å å | Åalæp | [ʔ] yæn [∅] | Åælaha, dœåbha |
 |ܒ | B b | Beyt | [b]| Baba, sabab |
 |ܓ| G g | Gamal | [g], [ɟ], yæn [ɟ͡ʝ]| gumla, tælga |
-| ܕ| D d| Dalat | [d] | dawa, cadrfa |
+| ܕ| D d| Dalat | [d] | dawa, cadrva |
 |ܗ | H h | He | [h] yæn [∅] | hawnana, næhra |
 | ܘ| W w | Waw | [w] yæn [v] | Warda, Cawma |
 | ܙ|Z z | Zayn | [z] | Zuzë, åazœl |
 |ܚ | X x | Xeyt | [χ], [x], yæn [ħ]| åælaha, dœåbha |
-|ܛ | V v |Veyt | [tˤ] | Veyra, xœvë |
+|ܛ | F f |Feyt | [tˤ] | Feyra, xœfë |
 | ܝ| Y y|Yod | [j] | Yulpana |
-| ܟ| K k | Kap | [k], [kʰ], [c], [cʰ], [c͡ç], yæn [c͡çʰ] | Karfa, tœkëå |
+| ܟ| K k | Kap | [k], [kʰ], [c], [cʰ], [c͡ç], yæn [c͡çʰ] | Karva, tœkëå |
 | ܠ| L l | Læmæd | [l]  | Lumadaå |
 | ܡ| M m | Mim | [m]  | Manaå, cælmuneå |
 |ܢ | N n | Nun | [n]  | Noraå |
-| ܣ| S s | Sœmkat | [s]  | Vasaå |
-| ܥ| F f | Fe | [ʔ], [ʕ], [◌ˤ] yæn [∅] | Fæm, frubhta, (åana) bafœn, yæn fdana n |
+| ܣ| S s | Sœmkat | [s]  | Fasaå |
+| ܥ| V v | Ve | [ʔ], [ʕ], [◌ˤ] yæn [∅] | Væm, vrubhta, (åana) bavœn, yæn vdana n |
 |ܦ | P p | Pe | [p] yæn [pʰ] | Pæyuxaå, pætputeå |
 |ܨ | C c | Cade | [sˤ]  | Cœydaå |
-|ܩ | Q q | Qop | [qˤ]  | Fœqraå |
+|ܩ | Q q | Qop | [qˤ]  | Vœqraå |
 | ܪ| R r | Reyj | [r]  | Rabaå |
 |ܫ | J j | Jin | [ʃ]  | Jœmjaå |
 | ܬ| T t | Tæo | [t] yæn [tʰ]  | Tæntuneå, tawaå |
 
 ## Åalæpbeyt Rukakhanayë - Soft Letters
-|Åatota|Jœma|Qala IPA| Vuphsë |
+|Åatota|Jœma|Qala IPA| Fuphsë |
 | --- | --- | --- | --- |
 | Bh bh| Bheyt | [w] yæn [v]| ktabha |
 | Gh gh|Ghamal |[ɣ], [ʁ] yæn [ʀ] | Ghazalaå | 
@@ -37,7 +37,7 @@ Welcome to the Åalæpbeyt wiki!
 | Th th|Thæo | [θ] | Radithaå |
 
 ## åalæpbeyt Mæggliyanayë - Worn Letters
-|åatota|Jœma|Qala IPA| Vuphsë |
+|åatota|Jœma|Qala IPA| Fuphsë |
 | --- | --- | --- | --- |
 | Gg gg| Ggamal|[ɟ͡ʝ]| Ggænggær |
 | Kk kk| Kkap| [c͡ç] yæn [c͡çʰ]| Kkipaå |
@@ -45,7 +45,7 @@ Welcome to the Åalæpbeyt wiki!
 | Jj jj| Jjin| [ʒ]| Qarjjalaå |
 
 ## Zaoåë - Vowels
-|Zaoåa|Jœma|Qala IPA| Vuphsë |
+|Zaoåa|Jœma|Qala IPA| Fuphsë |
 | --- | --- | --- | --- |
 |A a |Zqapa | | |
 | Æ æ |Ptakha | | |
@@ -56,13 +56,13 @@ Welcome to the Åalæpbeyt wiki!
 | I i | Xoaca| | |
 
 ## Syamë - Plæral Vowels
-|Syamë|Qala IPA| Vuphsë |
+|Syamë|Qala IPA| Fuphsë |
 | --- | --- | --- |
 | Ë ë| x| x|
 |Ÿ ÿ |x |x |
 
-# Yaosœp brona d’daoýd, la zadået lœ’jqala d’haoya bækhtukh, sabab hao d’pýj leh b’wina biuh mœn ruxa d’qudja ileh. 
+# Yawsœp bronaå d’dawid, laå zadvet lœ’jqalaå d’hawyaå bækhtukh, sabab haw d’pij leh b’finaå biuh mœn ruxaå d’qudjaå ileh. 
 
-# Bœt hæcla brona, u’bœt qareyt jœmeh ijoå, sabab hao bœt pærœq l’åæmeh mœn xwiyatÿhy.
+# Bœt hæclaå bronaå, u’bœt qareyt jœmeh ijov, sabab haw bœt pærœq l’væmeh mœn xfiyatïhy.
 
-# Pœwqë qa mutabha d'lizo, palwœ b'yaoma d'årobhta d'7 canon 1. 
+# Pœfqëå qaå mutabhaå d'lizo, bœt palfœå b'yawmaå d'vrobhtaå d'7 canon 1. 
