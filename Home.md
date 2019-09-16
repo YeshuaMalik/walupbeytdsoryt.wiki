@@ -1,7 +1,7 @@
 Welcome to the Åalæpbeyt wiki!
 
 ## Åalæpbeyt - Alphabet
-| ---| Åatota | Jœma | Qala IPA | Fuphsë |
+| ܐܵܬܘܿܬܵܐ| Åatota | Jœma | Qala IPA | Fuphsë |
 |--- | --- | --- | --- | --- |
 | ܐ| Å å | Åalæp | [ʔ] yæn [∅] | Åælaha, dœåbha |
 |ܒ | B b | Beyt | [b]| Baba, sabab |
