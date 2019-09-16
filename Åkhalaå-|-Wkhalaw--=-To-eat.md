@@ -1,4 +1,4 @@
-## Åkhalaå - To be
+## Åkhalaå - Eat
 |Gœnsaå|Parcupaå xdanayaå|Mœlthaå msærvpaå|Parcupaå sægiyanayå| Mœlthaå msærvpaå |
 |---| --- | --- | --- | --- |
 |Åurzayaå|Åanaå |åakhlœn |Åaxnan |åakhlœx |
@@ -9,7 +9,7 @@
 |Nœqbhayaå|Hay | åakhlaæ|Hani | åakhli|
 |Lœsfranaå| Åahaå | åakhœl| Hani| åakhli|
 
-## Wkhalaw - To be
+## Wkhalaw - Eat
 |Ginsaw|Parcópaw xdanayaw|Milthaw msurvpaw|Parcópaw sugýyanayw| Milthaw msurvpaw |
 |---| --- | --- | --- | --- |
 |Wórzayaw|Wanaw |wakhlin |Waxnan |wakhlix |
