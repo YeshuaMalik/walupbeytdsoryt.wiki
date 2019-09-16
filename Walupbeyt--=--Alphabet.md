@@ -1,5 +1,5 @@
 ## Walupbeyt = Alphabet
-| ---| Watòtaw | Jimaw | Qalaw d'IPA | Fóphsëw |
+| ܐܵܬܘܿܬܵܐ| Watòtaw | Jimaw | Qalaw d'IPA | Fóphsëw |
 |--- | --- | --- | --- | --- |
 | ܐ| W w | Walup | [ʔ] yun [∅] | Wulahaw, diwbhaw |
 |ܒ | B b | Beyt | [b]| Babaw, sabab |
