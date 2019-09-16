@@ -10,12 +10,12 @@
 |Lœsfranaå| Åahaå | åakhœl| Hani| åakhli|
 
 ## Ækhalaæ - To be
-|Ginsaæ|Parcupaæ xdanayaæ|Milthaæ msurvpaæ|Parcupaæ sugýyanayæ| Milthaæ msurvpaæ |
+|Ginsaæ|Parcópaæ xdanayaæ|Milthaæ msurvpaæ|Parcópaæ sugýyanayæ| Milthaæ msurvpaæ |
 |---| --- | --- | --- | --- |
-|Æurzayaæ|Æanaæ |æakhlin |Æaxnan |æakhlix |
+|Æórzayaæ|Æanaæ |æakhlin |Æaxnan |æakhlix |
 |Niqbhayaæ| Æanaæ |æakhlan | Æaxnan | æakhlix|
-|Æurzayaæ|Æant |æakhlit |Æaxtun | æakhlýton|
-|Niqbhayaæ| Æanty| æakhlaty|Æaxtun | æakhlýton|
-|Æurzayaæ|Hao | æakhil|Haný | Æakhlý|   
+|Æórzayaæ|Æant |æakhlit |Æaxtun | æakhlýtón|
+|Niqbhayaæ| Æanty| æakhlaty|Æaxtun | æakhlýtón|
+|Æórzayaæ|Hao | æakhil|Haný | Æakhlý|   
 |Niqbhayaæ|Hay | æakhlaæ|Haný | æakhlý|
-|Lisfranaæ| Æahaæ | æakhýl| Haný| æakhlý|
+|Lisvranaæ| Æahaæ | æakhýl| Haný| æakhlý|
