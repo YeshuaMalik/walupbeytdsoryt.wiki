@@ -3,7 +3,7 @@ Welcome to the Åalæpbeyt wiki!
 ## Åalæpbeyt - Alphabet
 | ---| Åatota | Jœma | Qala IPA | Vuphsë |
 |--- | --- | --- | --- | --- |
-| ܐ#| Å å | Åalæp | [ʔ] yæn [∅] | Åælaha, dœåbha |
+| ܐ| Å å | Åalæp | [ʔ] yæn [∅] | Åælaha, dœåbha |
 |ܒ | B b | Beyt | [b]| Baba, sabab |
 |ܓ| G g | Gamal | [g], [ɟ], yæn [ɟ͡ʝ]| gumla, tælga |
 | ܕ| D d| Dalat | [d] | dawa, cadrfa |
@@ -12,19 +12,19 @@ Welcome to the Åalæpbeyt wiki!
 | ܙ|Z z | Zayn | [z] | Zuzë, åazœl |
 |ܚ | X x | Xeyt | [χ], [x], yæn [ħ]| åælaha, dœåbha |
 |ܛ | V v |Veyt | [tˤ] | Veyra, xœvë |
-| ܝ| Y y|Yod | [j] | yolpana |
-| ܟ| K k | Kap | [k], [c], yæn [c͡ç] | Kara, tœkëå |
-| ܠ| L l | Læmæd | [l]  | åælaha, dœåbha |
-| ܡ| M m | Mim | [M]  | åælaha, dœåbha |
-|ܢ | N n | Nun | [l]  | åælaha, dœåbha |
-| ܣ| S s | Sœmkat | [s]  | åælaha, dœåbha |
-| ܥ| F f | Fe | [ʔ], [ʕ], [◌ˤ] yæn [∅] | Œrubhta, Œdana, (åana) baœœn |
-|ܦ | P p | Pe | [p]  | åælaha, dœåbha |
-|ܨ | C c | Cade | [sˤ]  | åælaha, dœåbha |
-|ܩ | Q q | Qop | [qˤ]  | åælaha, dœåbha |
-| ܪ| R r | Reyj | [r]  | åælaha, dœåbha |
-|ܫ | J j | Jin | [ʃ]  | åælaha, dœåbha |
-| ܬ| T t | Tæo | [t]  | åælaha, dœåbha |
+| ܝ| Y y|Yod | [j] | Yulpana |
+| ܟ| K k | Kap | [k], [kʰ], [c], [cʰ], [c͡ç], yæn [c͡çʰ] | Karfa, tœkëå |
+| ܠ| L l | Læmæd | [l]  | Lumadaå |
+| ܡ| M m | Mim | [m]  | Manaå, cælmuneå |
+|ܢ | N n | Nun | [n]  | Noraå |
+| ܣ| S s | Sœmkat | [s]  | Vasaå |
+| ܥ| F f | Fe | [ʔ], [ʕ], [◌ˤ] yæn [∅] | Fæm, frubhta, (åana) bafœn, yæn fdana n |
+|ܦ | P p | Pe | [p] yæn [pʰ] | Pæyuxaå, pætputeå |
+|ܨ | C c | Cade | [sˤ]  | Cœydaå |
+|ܩ | Q q | Qop | [qˤ]  | Fœqraå |
+| ܪ| R r | Reyj | [r]  | Rabaå |
+|ܫ | J j | Jin | [ʃ]  | Jœmjaå |
+| ܬ| T t | Tæo | [t] yæn [tʰ]  | Tæntuneå, tawaå |
 
 ## Åalæpbeyt Rukakhanayë - Soft Letters
 |Åatota|Jœma|Qala IPA| Vuphsë |
@@ -40,7 +40,7 @@ Welcome to the Åalæpbeyt wiki!
 |åatota|Jœma|Qala IPA| Wuphsë |
 | --- | --- | --- | --- |
 | Gg gg| Ggamal| | |
-| Kk kk| Kkap| | |
+| Kk kk| Kkap| [c͡ç] yæn [c͡çʰ]| |
 | Zz zz| Zzayn| | |
 | Jj jj| Jjin| | |
 
@@ -61,8 +61,8 @@ Welcome to the Åalæpbeyt wiki!
 | Ë ë| x| x|
 |Ÿ ÿ |x |x |
 
-# Yawsœp brona d’dawid, la zadfet lœ’jqala d’hawya bækhtukh, sabab haw d’pýj leh b’vina biuh mœn ruxa d’qudja ileh. 
+# Yaosœp brona d’daoýd, la zadået lœ’jqala d’haoya bækhtukh, sabab hao d’pýj leh b’wina biuh mœn ruxa d’qudja ileh. 
 
-# Bœt hæcla brona, u’bœt qareyt jœmeh ijof, sabab haw bœt pærœq l’fæmeh mœn xviyatÿhy.
+# Bœt hæcla brona, u’bœt qareyt jœmeh ijoå, sabab hao bœt pærœq l’åæmeh mœn xwiyatÿhy.
 
-# Pœvqë qa mutabha d'lœzo, palvœ b'yawma d'vrubhta d'7 canon 1. 
+# Pœwqë qa mutabha d'lizo, palwœ b'yaoma d'årobhta d'7 canon 1. 
