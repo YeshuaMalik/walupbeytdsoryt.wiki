@@ -1,26 +1,25 @@
-## Walupbeyt - Alphabet
-| Watòta | Jɛma | Qala IPA | Ŧóṗsë |
-| --- | --- | --- | --- |
-| Æ æ | Æaləp | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
-| B b | Beyt | [b]| Baba, sabab |
-| G g | Gamal | [g] yən [ɟ] | gómla, təlga |
-| D d| Dalat | [d] | dawa, cadråa |
-| H h | He | [h] yən [∅] | haonana, nəhra |
-| O o | Oao | [w] yən [v] | Warda, Cawma |
-|Z z | Zayn | [z] | Zuze, Æazɛl |
-| X x | Xeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
-| Ŧ ŧ|Ŧeyt | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
-| Y y|Yod | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
-| K k | Kap | [k] yən [∅] | Æəlaha, dɛæḃa |
-| L l | Ləməd | [l]  | Æəlaha, dɛæḃa |
-| M m | Mým | [M]  | Æəlaha, dɛæḃa |
-| N n | Nón | [l]  | Æəlaha, dɛæḃa |
-| S s | Sɛmka | [s]  | Æəlaha, dɛæḃa |
-| Å å | Åe | [ʔ], [ʕ], [◌ˤ] yən [∅] | Åróḃta, Ådana, baåɛn |
-| P p | Pe | [p] yən [∅]  | Æəlaha, dɛæḃa |
-| C c | Cade | [sˤ]  | Æəlaha, dɛæḃa |
-| Q q | Qop | [qˤ]  | Æəlaha, dɛæḃa |
-| R r | Reyj | [r]  | Æəlaha, dɛæḃa |
-| J j | Jýn | [ʃ]  | Æəlaha, dɛæḃa |
-| T t | Təo | [t]  | Æəlaha, dɛæḃa |
-| C c | Ləməd | [l]  | Æəlaha, dɛæḃa |
+## Walupbeyt = Alphabet
+| ---| Watòtaw | Jimaw | Qalaw d'IPA | Fóphsëw |
+|--- | --- | --- | --- | --- |
+| ܐ| Å å | Walup | [ʔ] yun [∅] | Wulahaw, diwbhaw |
+|ܒ | B b | Beyt | [b]| Babaw, sabab |
+|ܓ| G g | Gamal | [g], [ɟ], yun [ɟ͡ʝ]| gómlaw, tulgaw |
+| ܕ| D d| Dalat | [d] | dawa, cadrvaw |
+|ܗ | H h | Hew | [h] yun [∅] | haonanaw, nuhraw |
+| ܘ| W w | Oao | [w] yun [v] | Oardaw, Caomaw |
+| ܙ|Z z | Zayn | [z] | Zózëw, wazil |
+|ܚ | X x | Xeyt | [χ], [x], yun [ħ]| xóbaw|
+|ܛ | F f |Feyt | [tˤ] | Feyraw, xifëw |
+| ܝ| Y y|Yod | [j] | Yólpanaw |
+| ܟ| K k | Kap | [k], [kʰ], [c], [cʰ], [c͡ç], yæn [c͡çʰ] | Karvaw, tikëw |
+| ܠ| L l | Lumud | [l]  | Lómadaw |
+| ܡ| M m | Mým | [m]  | Manaw, culmónew |
+|ܢ | N n | Nón | [n]  | Nòraw |
+| ܣ| S s | Simkat | [s]  | Fasaw |
+| ܥ| V v | Vew | [ʔ], [ʕ], [◌ˤ] yun [∅] | Vum, vròbhtaw, (wanaw) bavin, yun vdanaw |
+|ܦ | P p | Pew | [p] yun [pʰ] | Puyóxaw, putpóteh |
+|ܨ | C c | Cadew | [sˤ]  | Ciydaw |
+|ܩ | Q q | Qop | [qˤ]  | Viqraw |
+| ܪ| R r | Reyj | [r]  | Rabaw |
+|ܫ | J j | Jýn | [ʃ]  | Jimjaw |
+| ܬ| T t | Tuo | [t] yun [tʰ]  | Tuntóneh, taoaw |
