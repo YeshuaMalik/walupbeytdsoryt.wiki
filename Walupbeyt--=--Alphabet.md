@@ -1,5 +1,5 @@
-## Æaləpbeyt - Alphabet
-| Æatòta | Jɛma | Qala IPA | Ŧóṗsë |
+## Walupbeyt - Alphabet
+| Watòta | Jɛma | Qala IPA | Ŧóṗsë |
 | --- | --- | --- | --- |
 | Æ æ | Æaləp | [ʔ] yən [∅] | Æəlaha, dɛæḃa |
 | B b | Beyt | [b]| Baba, sabab |
