@@ -30,22 +30,22 @@ Welcome to the Åalæpbeyt wiki!
 |Åatota|Jœma|Qala IPA| Vuphsë |
 | --- | --- | --- | --- |
 | Bh bh| Bheyt | [w] yæn [v]| ktabha |
-| Gh gh|Ghamal |[ɣ], [ʁ] yæn [ʀ] | Ghzala | 
-| Dh dh| Dhalat| [ð] | x |
-| Kh kh| Khap| [χ] yæn [x] | x |
-|Ph ph | Phe| [f] | x |
-| Th th|Thæo | [θ] | x |
+| Gh gh|Ghamal |[ɣ], [ʁ] yæn [ʀ] | Ghazalaå | 
+| Dh dh| Dhalat| [ð] | Tædh |
+| Kh kh| Khap| [χ] yæn [x] | Åkhalaå |
+|Ph ph | Phe| [f] | Fuphsaå |
+| Th th|Thæo | [θ] | Radithaå |
 
 ## åalæpbeyt Mæggliyanayë - Worn Letters
-|åatota|Jœma|Qala IPA| Wuphsë |
+|åatota|Jœma|Qala IPA| Vuphsë |
 | --- | --- | --- | --- |
-| Gg gg| Ggamal| | |
-| Kk kk| Kkap| [c͡ç] yæn [c͡çʰ]| |
-| Zz zz| Zzayn| | |
-| Jj jj| Jjin| | |
+| Gg gg| Ggamal|[ɟ͡ʝ]| Ggænggær |
+| Kk kk| Kkap| [c͡ç] yæn [c͡çʰ]| Kkipaå |
+| Zz zz| Zzayn| [ʒ]| Qarzzalaå |
+| Jj jj| Jjin| [ʒ]| Qarjjalaå |
 
 ## Zaoåë - Vowels
-|Zaoåa|Jœma|Qala IPA| Wuphsë |
+|Zaoåa|Jœma|Qala IPA| Vuphsë |
 | --- | --- | --- | --- |
 |A a |Zqapa | | |
 | Æ æ |Ptakha | | |
