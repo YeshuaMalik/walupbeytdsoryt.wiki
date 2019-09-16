@@ -4,7 +4,7 @@
 | ܐ| W w | Walup | [ʔ] yun [∅] | Wulahaw, diwbhaw |
 |ܒ | B b | Beyt | [b]| Babaw, sabab |
 |ܓ| G g | Gamal | [g], [ɟ], yun [ɟ͡ʝ]| gómlaw, tulgaw |
-| ܕ| D d| Dalat | [d] | dawa, cadrvaw |
+| ܕ| D d| Dalat | [d] | daoaw, cadrvaw |
 |ܗ | H h | Hew | [h] yun [∅] | haonanaw, nuhraw |
 | ܘ| W w | Oao | [w] yun [v] | Oardaw, Caomaw |
 | ܙ|Z z | Zayn | [z] | Zózëw, wazil |
