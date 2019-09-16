@@ -1,8 +1,8 @@
-#Templates for conjugation
+# Templates for conjugation
 
-##Present Simple
+## Present Simple
 
-##Milthaw kiVaVV 
+## Milthaw kiVaVV 
 
 |Ginsaw|Parcópaw xdanayaw|Milthaw msurvpaw|Parcópaw sugýyanayw| Milthaw msurvpaw |
 |---| --- | --- | --- | --- |
