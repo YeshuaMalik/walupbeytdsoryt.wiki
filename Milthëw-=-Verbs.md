@@ -1,7 +1,9 @@
 #Templates for conjugation
 
 ##Present Simple
+
 ##Milthaw kiVaVV 
+
 |Ginsaw|Parcópaw xdanayaw|Milthaw msurvpaw|Parcópaw sugýyanayw| Milthaw msurvpaw |
 |---| --- | --- | --- | --- |
 |Wórzayaw|Wanaw |kiVaVVin |Waxnan |kiVaVVix |
@@ -13,6 +15,7 @@
 |Lisfranaw| Wahaw | kiVaViV| Haný| kiVaVVý|
 
 ###Fóphsaw b'milthaw 'tkharaw; wahaw milthaw ýtleh viqraw T-Kh-R
+
 |Ginsaw|Parcópaw xdanayaw|Milthaw msurvpaw|Parcópaw sugýyanayw| Milthaw msurvpaw |
 |---| --- | --- | --- | --- |
 |Wórzayaw|Wanaw |kiTaKhRin |Waxnan |kiTaKhRix |
