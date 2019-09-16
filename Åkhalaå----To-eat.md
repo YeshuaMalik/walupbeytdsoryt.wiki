@@ -15,7 +15,7 @@
 |Wórzayaw|Wanaw |wakhlin |Waxnan |wakhlix |
 |Niqbhayaw| Wanaw |wakhlan | Waxnan | wakhlix|
 |Wórzayaw|Want |wakhlit |Waxtun | wakhlýtón|
-|Niqbhayaw| Wanty| wakhlaty|Waxtun | wakhlýtón|
+|Niqbhayaw| Wantý| wakhlaty|Waxtun | wakhlýtón|
 |Wórzayaw|Hao | wakhil|Haný | wakhlý|   
 |Niqbhayaw|Hay | wakhlaw|Haný | wakhlý|
 |Lisfranaw| Wahaw | wakhýl| Haný| wakhlý|
