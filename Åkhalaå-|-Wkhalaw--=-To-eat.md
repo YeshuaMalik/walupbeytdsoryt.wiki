@@ -1,7 +1,7 @@
 ## Åkhalaå - Eat
 |Gœnsaå|Parcupaå xdanayaå|Mœlthaå msærvpaå|Parcupaå sægiyanayå| Mœlthaå msærvpaå |
 |---| --- | --- | --- | --- |
-|Åurzayaå|Åanaå |åakhlœn |Åaxnan |ki åakhlœx |
+|Åurzayaå|Åanaå |ki åakhlœn |Åaxnan |ki åakhlœx |
 |Nœqbhayaå| Åanaå |ki åakhlan | Åaxnan | ki åakhlœx|
 |Åurzayaå|Åant |ki åakhlœt |Åaxtun | ki åakhliton|
 |Nœqbhayaå| Åanty| ki åakhlaty|Åaxtun |ki åakhliton|
