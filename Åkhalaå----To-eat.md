@@ -9,13 +9,13 @@
 |Nœqbhayaå|Hay | åakhlaæ|Hani | åakhli|
 |Lœsfranaå| Åahaå | åakhœl| Hani| åakhli|
 
-## Ækhalaæ - To be
-|Ginsaæ|Parcópaæ xdanayaæ|Milthaæ msurvpaæ|Parcópaæ sugýyanayæ| Milthaæ msurvpaæ |
+## Wkhalaw - To be
+|Ginsaw|Parcópaw xdanayaw|Milthaw msurvpaw|Parcópaw sugýyanayw| Milthaw msurvpaw |
 |---| --- | --- | --- | --- |
-|Æórzayaæ|Æanaæ |æakhlin |Æaxnan |æakhlix |
-|Niqbhayaæ| Æanaæ |æakhlan | Æaxnan | æakhlix|
-|Æórzayaæ|Æant |æakhlit |Æaxtun | æakhlýtón|
-|Niqbhayaæ| Æanty| æakhlaty|Æaxtun | æakhlýtón|
-|Æórzayaæ|Hao | æakhil|Haný | Æakhlý|   
-|Niqbhayaæ|Hay | æakhlaæ|Haný | æakhlý|
-|Lisvranaæ| Æahaæ | æakhýl| Haný| æakhlý|
+|Wórzayaw|Wanaw |wakhlin |Waxnan |wakhlix |
+|Niqbhayaw| Wanaw |wakhlan | Waxnan | wakhlix|
+|Wórzayaw|Want |wakhlit |Waxtun | wakhlýtón|
+|Niqbhayaw| Wanty| wakhlaty|Waxtun | wakhlýtón|
+|Wórzayaw|Hao | wakhil|Haný | wakhlý|   
+|Niqbhayaw|Hay | wakhlaw|Haný | wakhlý|
+|Lisfranaw| Wahaw | wakhýl| Haný| wakhlý|
