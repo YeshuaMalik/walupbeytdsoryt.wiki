@@ -14,7 +14,7 @@
 |Niqbhayaw|Hay | kiVaVVaw|Haný | kiVaVVý|
 |Lisfranaw| Wahaw | kiVaViV| Haný| kiVaVVý|
 
-### Fóphsaw b'milthaw 'tkharaw; wahaw milthaw ýtleh viqraw T-Kh-R
+### Fóphsaw b'milthaw 'tkharaw'; viqraw d'wahaw milthaw 'T-Kh-R' yleh
 
 |Ginsaw|Parcópaw xdanayaw|Milthaw msurvpaw|Parcópaw sugýyanayw| Milthaw msurvpaw |
 |---| --- | --- | --- | --- |
