@@ -1,10 +1,9 @@
-## Tkharaw - Remember
-|Ginsaw|Parcópaw xdanayaw|Milthaw msurvpaw|Parcópaw sugýyanayw| Milthaw msurvpaw |
+## Dkharaw - Remember
+|Ginsaw|Purcòpaw xdanayaw|Milthaw msurvpaw|Purcòpaw sugýyanayw| Milthaw msurvpaw |
 |---| --- | --- | --- | --- |
-|Wórzayaw|Wanaw |kiw takhrin |Waxnan |kiw takhrix |
-|Niqbhayaw| Wanaw |kiw takhran | Waxnan | kiw takhrix|
-|Wórzayaw|Want |kiw takhrit |Waxtun | kiw takhrýtón|
-|Niqbhayaw| Wantý| kiw takhraty|Waxtun | kiw takhrýtón|
-|Wórzayaw|Hao | kiw takhir|Haný | kiw takhrý|   
-|Niqbhayaw|Hay | kiw takhraw|Haný | kiw takhrý|
-|Lisfranaw| Wahaw | kiw takhir| Haný| kiw takhrý|
+|Dikhranayaw|Wanaw |kew dakhrin |Waxnan |kew takhrux |
+|Niqbtanayaw| Wanaw |kew dakhrany | --- | ---|
+|Dikhranayaw|Want |kew dakhrit |Waxtun | kew takhrýtón|
+|Niqbtanayaw| Wantý| kew dakhruty|--- | ---|
+|Dikhranayaw|Hao | kew takhir|Haný | kew takhrý|   
+|Niqbtanayaw|Hay | kew takhraw|--- | ---|
