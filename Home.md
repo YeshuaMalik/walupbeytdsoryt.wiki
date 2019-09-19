@@ -1,14 +1,14 @@
-Welcome to the Åalæpbeyt wiki!
+Pjayna b'Wtaytòkhón wal Buyt-Walupbeyt Wiki
 
-## Åalæpbeyt - Alphabet
+## Walupbeyt - Alphabet
 | ܐܵܬܘܿܬܵܐ| Åatota | Jœma | Qala IPA | Fuphsë |
 |--- | --- | --- | --- | --- |
-| ܐ| Å å | Åalæp | [ʔ] yæn [∅] | Åælaha, dœåbha |
+| ܐ| W w | Åalæp | [ʔ] yæn [∅] | Åælaha, dœåbha |
 |ܒ | B b | Beyt | [b]| Baba, sabab |
 |ܓ| G g | Gamal | [g], [ɟ], yæn [ɟ͡ʝ]| gumla, tælga |
 | ܕ| D d| Dalat | [d] | dawa, cadrva |
 |ܗ | H h | He | [h] yæn [∅] | hawnana, næhra |
-| ܘ| W w | Waw | [w] yæn [v] | Warda, Cawma |
+| ܘ| O o | Waw | [w] yæn [v] | Warda, Cawma |
 | ܙ|Z z | Zayn | [z] | Zuzë, åazœl |
 |ܚ | X x | Xeyt | [χ], [x], yæn [ħ]| åælaha, dœåbha |
 |ܛ | F f |Feyt | [tˤ] | Feyra, xœfë |
@@ -48,12 +48,12 @@ Welcome to the Åalæpbeyt wiki!
 |Zaoåa|Jœma|Qala IPA| Fuphsë |
 | --- | --- | --- | --- |
 |A a |Zqapa | | |
-| Æ æ |Ptakha | | |
+| U u |Ptakha | | |
 |E e  |Zlama Pjiqa | | |
-| Œ œ| Zlama Qæjya| | |
-|O o |Rbhaxa | | |   
-|U u | Roaca| | |
-| I i | Xoaca| | |
+| I i| Zlama Qæjya| | |
+|Ò ò |Rbhaxa | | |   
+|Ó ó | Roaca| | |
+| Ý ý | Xoaca| | |
 
 ## Syamë - Plæral Vowels
 |Syamë|Qala IPA| Fuphsë |
