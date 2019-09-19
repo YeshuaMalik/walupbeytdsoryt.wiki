@@ -1,5 +1,5 @@
 ## Dkharaw - Remember
-|Ginsaw|Purcòpaw xdanayaw|Milthaw msurvpaw|Purcòpaw sugýyanayw| Milthaw msurvpaw |
+|Ginsaw|Purcòpaw xdanayaw| Msurvpaw|Purcòpaw sugýyanayw| Msurvpaw |
 |---| --- | --- | --- | --- |
 |Dikhranayaw|Wanaw |kew dakhrin |Waxnan |kew dakhrux |
 |Niqbtanayaw| Wanaw |kew dakhrany | --- | ---|
