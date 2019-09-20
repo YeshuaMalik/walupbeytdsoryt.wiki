@@ -1,3 +1,7 @@
+# Survupta d'Milalew d'Sórýt
+### Kód xdaw miltaw d'lijana d'Sórýt wýt lah viqraw ókyólaw. Viqraw d'lejana Waròraya wýt leh wurbvaw kyóleh qiryew "pavil," "pupvil," "mupvil", "jupvil." Wunew wurbvaw kyólew dmilalew kew vabhrý bzubhneh bvudanaw. 
+
+
 # Templates for conjugation
 
 ## Present Simple
