@@ -1,6 +1,6 @@
 # Survupta d'Milalew d'Sórýt
 
-### Kód xdaw miltaw d'lejana d'Sórýt wýt lah viqraw ó'kyólaw. Viqraw d'lejana Waròraya wýt leh wurbvaw kyóleh qiryew "pavil," "puvil," "mupvil", ó'"jupvil." Wunew wurbvaw kyólew dmilalew kew vabhrý b'zubhneh bivdanaw dsórvapaw, ówunew watoatew muplatew kew payjý mózyidew vuluyhy: (b, d, l, m, mit, mitt) ówóp zew wunew watoatew nuqýpwatew (w, h, h?, o, y, m, n, t, ókh, khy, òn, hòn, yhy,), yun zew b'juxluptaw d'zaovew, wuykh:   
+### Kód  xdaw  miltaw  d'lejanaw  d'Sórýt  wýt  lah  viqraw  ó'kyólaw.  Viqraw  d'lejanaw  Waròrayaw  wýt  leh  wurbvaw  kyólew  qiryew  pavil,  puvil,  mupvil,  ó'jupvil.  Wunew  wurbvaw  kyólew  d’milalew  kew  vabhrý  b'zubhneh  bivdanaw  dsórvapaw,  ó’wunew  watoatew  muplatew  kew  payjý  mózyidew  vuluyhy:  (b,  d,  l,  m,  mit,  mitt)  ó’wóp  zew  wunew  watoatew  nuqýpwatew  (w,  h,  o,  y,  m,  n,  t,  ókh,  khy,  òn,  hòn,  yhy,),  yun  zew  b'juxluptaw  d'zaovew,  wuykh:   
 
 
 # Templates for conjugation
