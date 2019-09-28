@@ -1,9 +1,9 @@
-Pjayna b'Wtaytòkhón wal Buyt-Walupbeyt Wiki
+Pjayna b'Ætaytòkhón œal Buyt-Æalupbeyt Wiki
 
 ## Walupbeyt - Alphabet
-| ܐܵܬܘܿܬܵܐ| Åatota | Jœma | Qala IPA | Fuphsë |
+| ܐܵܬܘܿܬܵܐ| Æatota | Jœma | Qala IPA | Fuphsë |
 |--- | --- | --- | --- | --- |
-| ܐ| W w | Åalæp | [ʔ] yæn [∅] | Åælaha, dœåbha |
+| ܐ| Æ æ | Æalup | [ʔ] yæn [∅] | Åælaha, dœåbha |
 |ܒ | B b | Beyt | [b]| Baba, sabab |
 |ܓ| G g | Gamal | [g], [ɟ], yæn [ɟ͡ʝ]| gumla, tælga |
 | ܕ| D d| Dalat | [d] | dawa, cadrva |
@@ -29,23 +29,23 @@ Pjayna b'Wtaytòkhón wal Buyt-Walupbeyt Wiki
 ## Åalæpbeyt Rukakhanayë - Soft Letters
 |Åatota|Jœma|Qala IPA| Fuphsë |
 | --- | --- | --- | --- |
-| Bh bh| Bheyt | [w] yæn [v]| ktabha |
-| Gh gh|Ghamal |[ɣ], [ʁ] yæn [ʀ] | Ghazalaå | 
-| Dh dh| Dhalat| [ð] | Tædh |
-| Kh kh| Khap| [χ] yæn [x] | Åkhalaå |
-|Ph ph | Phe| [f] | Fuphsaå |
-| Th th|Thæo | [θ] | Radithaå |
+| Bw bh| Bweyt | [w] yæn [v]| ktabwa |
+| Gw gw|Gwamal |[ɣ], [ʁ] yæn [ʀ] | Gwazalaå | 
+| Dw dw| Dwalat| [ð] | Tædw |
+| Kw kw| Kwap| [χ] yæn [x] | Åkwalaå |
+|Pw pw | Pwe| [f] | Fupwsaå |
+| Tw tw|Twæo | [θ] | Raditwaå |
 
 ## åalæpbeyt Mæggliyanayë - Worn Letters
-|åatota|Jœma|Qala IPA| Fuphsë |
+|åatota|Jœma|Qala IPA| Fupwsë |
 | --- | --- | --- | --- |
-| Gg gg| Ggamal|[ɟ͡ʝ]| Ggænggær |
-| Kk kk| Kkap| [c͡ç] yæn [c͡çʰ]| Kkipaå |
-| Zz zz| Zzayn| [ʒ]| Qarzzalaå |
-| Jj jj| Jjin| [ʒ]| Qarjjalaå |
+| Gv gv| Gvamal|[ɟ͡ʝ]| Gvungwir |
+| Kw kw| Kwap| [c͡ç] yun [c͡çʰ]| Kwipaå |
+| Zv zv| Zvayn| [ʒ]| Qarzvalaå |
+| Jv jv| Jvin| [ʒ]| Æórmýzvnaytaæ |
 
 ## Zaoåë - Vowels
-|Zaoåa|Jœma|Qala IPA| Fuphsë |
+|Zaoåa|Jœma|Qala IPA| Fupwsë |
 | --- | --- | --- | --- |
 |A a |Zqapa | | |
 | U u |Ptakha | | |
@@ -55,11 +55,6 @@ Pjayna b'Wtaytòkhón wal Buyt-Walupbeyt Wiki
 |Ó ó | Roaca| | |
 | Ý ý | Xoaca| | |
 
-## Syamë - Plæral Vowels
-|Syamë|Qala IPA| Fuphsë |
-| --- | --- | --- |
-| Ë ë| x| x|
-|Ÿ ÿ |x |x |
 
 # Yawsœp bronaå d’dawid, laå zadvet lœ’jqalaå d’hawyaå bækhtukh, sabab haw d’pij leh b’finaå biuh mœn ruxaå d’qudjaå ileh. 
 
